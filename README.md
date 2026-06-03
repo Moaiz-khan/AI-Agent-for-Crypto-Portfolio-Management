@@ -22,7 +22,23 @@ All insights and agent activities are visualised through an interactive Streamli
 - **Interactive Dashboard:** A comprehensive Streamlit dashboard featuring multiple tabs for price tracking, ML predictions, agent analysis, and blockchain transaction logs.
 - **Dual Execution Modes:**
   - `Live Mode`: Runs continuously, looping every 5 minutes and interacting with the blockchain.
-  - `Dataset Mode`: Runs historical backtesting on static datasets.
+- `Dataset Mode`: Runs historical backtesting on static datasets.
+
+---
+
+## 📸 Dashboard Previews
+
+### Live Market Overview
+![Live Market Overview](assets/overview.png)
+
+### ML Price Prediction (7-Day Forecast)
+![ML Price Prediction](assets/predictions.png)
+
+### AlphaSeek RL Cluster (FinRL Task-2)
+![AlphaSeek RL Cluster](assets/rl_cluster.png)
+
+### Model Error Matrix
+![Model Error Matrix](assets/error_matrix.png)
 
 ---
 
