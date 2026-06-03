@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+venv/
+env/
+.env
+
+# Build and Cache
+cache/
+artifacts/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data and Models
+datasets/
+task2_trained_model/
+*.csv
+*.pt
+*.h5
+*.pkl
+
+# Logs and State
+agent_logs.json
+latest_decision.json
+*.log
+
+# Hardhat
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
