@@ -4,7 +4,7 @@ import pandas as pd
 from ml.finrl.trade_simulator import EvalTradeSimulator
 import os
 import importlib
-import trade_simulator
+from ml.finrl import trade_simulator
 importlib.reload(trade_simulator) # Force Python to read the NEW file
 
 

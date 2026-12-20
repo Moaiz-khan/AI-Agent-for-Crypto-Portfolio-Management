@@ -1,4 +1,0 @@
-.\venv\Scripts\activate
-npx hardhat run contracts/scripts/deploy.cjs --network sepolia
-Your wallet address is: 0x535AD7a5Cc0b01C2BcB42A7209D7618A43D4d3Df
-run file = streamlit run "e:\AI Agent for Crypto Portfolio Management\dashboard\app.py"

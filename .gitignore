@@ -34,3 +34,18 @@ typechain-types/
 .DS_Store
 .vscode/
 .idea/
+
+# Deployment and private local files
+.venv*/
+.local/
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.key
+*.pem
+*.pfx
+*.keystore
+*.pth
+*.docx
+*.mp4
+activation.txt

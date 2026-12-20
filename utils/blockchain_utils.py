@@ -1,26 +1,25 @@
-from web3 import Web3
-import os
-from dotenv import load_dotenv  # pip install python-dotenv
+"""Read-only Sepolia integration. No accounts, private keys, signing or sending."""
+from urllib.parse import urlparse
 
-load_dotenv()
-w3 = Web3(Web3.HTTPProvider(os.getenv('ALCHEMY_SEPOLIA_RPC')))  # From .env
 
-# Contract address after deployment
-CONTRACT_ADDRESS = '0xYourDeployedAddress'
-ABI = [  # Paste ABI from compilation
-    {"anonymous": False, "inputs": [{"indexed": False, "name": "decision", "type": "string"}], "name": "DecisionLogged", "type": "event"},
-    {"inputs": [{"name": "decision", "type": "string"}], "name": "logDecision", "outputs": [], "stateMutability": "nonpayable", "type": "function"}
-]
+def read_sepolia_logs(rpc_url, contract_address):
+    if not rpc_url or not contract_address:
+        return {"status": "unconfigured", "logs": [], "message": "Read-only Sepolia connection is not configured"}
+    if urlparse(rpc_url).scheme != "https":
+        return {"status": "unavailable", "logs": [], "message": "An HTTPS Sepolia RPC endpoint is required"}
+    try:
+        from web3 import Web3
+        provider = Web3(Web3.HTTPProvider(rpc_url, request_kwargs={"timeout": 5}))
+        if provider.eth.chain_id != 11155111:
+            return {"status": "unavailable", "logs": [], "message": "Only the Sepolia testnet is supported"}
+        address = Web3.to_checksum_address(contract_address)
+        abi = [{"inputs": [], "name": "getLogs", "outputs": [{"type": "string[]"}], "stateMutability": "view", "type": "function"}]
+        contract = provider.eth.contract(address=address, abi=abi)
+        logs = contract.functions.getLogs().call()
+        return {"status": "connected", "logs": [str(value)[:2000] for value in logs[-20:]], "message": "Sepolia read-only connection verified"}
+    except Exception:
+        return {"status": "unavailable", "logs": [], "message": "Sepolia data is unavailable; no transaction was attempted"}
 
-contract = w3.eth.contract(address=CONTRACT_ADDRESS, abi=ABI)
 
 def log_decision(suggestion):
-    tx = contract.functions.logDecision(str(suggestion)).build_transaction({
-        'from': '0xYourWalletAddress',  # MetaMask
-        'gas': 200000,
-        'gasPrice': w3.to_wei('20', 'gwei'),
-        'nonce': w3.eth.get_transaction_count('0xYourWalletAddress')
-    })
-    # Sign and send (need private key or MetaMask integration; for beginner, use manual)
-    # Simplified: Print for now; add signing later
-    print(f"Logging: {tx}")
+    raise PermissionError("Blockchain writes are disabled. Public users cannot sign or submit transactions.")
