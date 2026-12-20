@@ -108,6 +108,8 @@ Tests cover deterministic simulated data, API failures, complete Prophet forecas
 
 ## Deployment
 
+[Linux/Python 3.12 tests and application health checks](https://github.com/Moaiz-khan/AI-Agent-for-Crypto-Portfolio-Management/actions/runs/50619423527) passed. The public application URL will be added after deployment is independently verified.
+
 Deploy on **Streamlit Community Cloud** using repository `Moaiz-khan/AI-Agent-for-Crypto-Portfolio-Management`, branch `main`, entry point `dashboard/app.py`, and Python `3.12`. Leave secrets empty for the initial Demo deployment. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for exact signup and deployment steps.
 
 No billing, paid APIs, wallet funding or blockchain deployment is required. The final public URL must be copied from the provider and verified; a hostname is not assumed in advance.

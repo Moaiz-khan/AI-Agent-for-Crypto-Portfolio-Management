@@ -30,7 +30,7 @@
 
 - `.env` contains API/RPC/private-key variable names and remains local; values were not displayed or copied into source/configuration.
 - Exact configured API/RPC/private-key values were scanned across all existing Git blobs; no matches were found. A private-key-block scan also found no matches. These are heuristic checks rather than a guarantee against all possible secret formats.
-- The repository already exists publicly at `Moaiz-khan/AI-Agent-for-Crypto-Portfolio-Management`; visibility was read, not changed. Publication of this session's changes requires owner approval.
+- The repository already exists publicly at `Moaiz-khan/AI-Agent-for-Crypto-Portfolio-Management`; visibility was read, not changed. The owner approved publication and the prepared application changes were pushed to `main` on 2026-12-20.
 - Existing local report/activation notes, video, virtual environments, generated state, datasets and checkpoints are excluded from new publication. Large local training inputs total roughly 1 GB and are not deployed.
 - Wallet private keys and exchange trading credentials must not be supplied to Community Cloud. The public app needs no secrets for Demo mode.
 
@@ -41,4 +41,5 @@
 - Clean Python 3.12 cloud-environment tests passed: 11 tests covering real Prophet forecasts, dashboard features, API failure behavior and transaction safety. Dependency validation checked 88 installed packages with no incompatibilities.
 - The running Streamlit server returned HTTP 200 with `ok` from `/_stcore/health`. An isolated Chrome check verified the simulated labels, disabled transactions, rebalance preview, seven-day forecast, market scan, unconfigured Sepolia message and analyst command, with no page JavaScript errors.
 - No full RL training/backtest or live blockchain write was attempted.
-- Streamlit signup, deployment and live URL verification are pending. No public app URL is claimed yet.
+- The owner confirmed Streamlit signup is ready. [Linux/Python 3.12 CI](https://github.com/Moaiz-khan/AI-Agent-for-Crypto-Portfolio-Management/actions/runs/50619423527) passed against commit `cf4c90896bde94c057b26fd2988c7bd1c4bb9840`: dependencies installed successfully, all 11 tests passed, and the running Streamlit health endpoint responded successfully.
+- Public Streamlit deployment and live URL verification are pending. No public app URL is claimed yet.

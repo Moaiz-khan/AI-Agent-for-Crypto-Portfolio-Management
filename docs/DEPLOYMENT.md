@@ -1,6 +1,6 @@
 # Streamlit Community Cloud deployment
 
-The app is compatible with Streamlit Community Cloud's free shared hosting. It starts with simulated market data and requires no secrets or wallet. The existing GitHub repository is already public; publishing prepared changes still requires the owner's approval in this session.
+The app is compatible with Streamlit Community Cloud's free shared hosting. It starts with simulated market data and requires no secrets or wallet. The existing GitHub repository is already public; the owner approved publishing the prepared changes, which are now on `main`. Linux CI passed. The owner has also confirmed the Streamlit account is ready, so continue at step 3.
 
 ## 1. Create the account
 
