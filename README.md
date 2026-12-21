@@ -1,5 +1,7 @@
 # NeuroChain DNA Agent
 
+**Live application:** [moaiz-crypto.streamlit.app](https://moaiz-crypto.streamlit.app/)
+
 A read-only cryptocurrency analytics application combining market data, seven-day Prophet forecasts, risk-adjusted allocation previews, and optional Ethereum Sepolia audit-log inspection.
 
 The Streamlit dashboard retains four views: market overview, price predictions, RL research examples, and agent analysis/logs. It starts with clearly labeled simulated data and requires no credentials to run. Public users cannot execute orders, sign transactions, connect a wallet, or transfer funds.
@@ -108,11 +110,11 @@ Tests cover deterministic simulated data, API failures, complete Prophet forecas
 
 ## Deployment
 
-[Linux/Python 3.12 tests and application health checks](https://github.com/Moaiz-khan/AI-Agent-for-Crypto-Portfolio-Management/actions/runs/50619423527) passed. The public application URL will be added after deployment is independently verified.
+[Linux/Python 3.12 tests and application health checks](https://github.com/Moaiz-khan/AI-Agent-for-Crypto-Portfolio-Management/actions/runs/50619423527) passed. The public app at [moaiz-crypto.streamlit.app](https://moaiz-crypto.streamlit.app/) passed independent browser checks for forecasts, allocation previews, market analysis, analyst commands, simulated-data labels and disabled transactions.
 
 Deploy on **Streamlit Community Cloud** using repository `Moaiz-khan/AI-Agent-for-Crypto-Portfolio-Management`, branch `main`, entry point `dashboard/app.py`, and Python `3.12`. Leave secrets empty for the initial Demo deployment. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for exact signup and deployment steps.
 
-No billing, paid APIs, wallet funding or blockchain deployment is required. The final public URL must be copied from the provider and verified; a hostname is not assumed in advance.
+No billing, paid APIs, wallet funding or blockchain deployment is required. The owner configured the short application URL [moaiz-crypto.streamlit.app](https://moaiz-crypto.streamlit.app/).
 
 ## Limitations
 

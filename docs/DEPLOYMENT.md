@@ -2,6 +2,10 @@
 
 The app is compatible with Streamlit Community Cloud's free shared hosting. It starts with simulated market data and requires no secrets or wallet. The existing GitHub repository is already public; the owner approved publishing the prepared changes, which are now on `main`. Linux CI passed. The owner has also confirmed the Streamlit account is ready, so continue at step 3.
 
+## Live application
+
+[https://moaiz-crypto.streamlit.app/](https://moaiz-crypto.streamlit.app/) is deployed publicly and passed independent demo-feature browser checks. The steps below document how to repeat the deployment.
+
 ## 1. Create the account
 
 1. Open [share.streamlit.io](https://share.streamlit.io/).

@@ -42,4 +42,7 @@
 - The running Streamlit server returned HTTP 200 with `ok` from `/_stcore/health`. An isolated Chrome check verified the simulated labels, disabled transactions, rebalance preview, seven-day forecast, market scan, unconfigured Sepolia message and analyst command, with no page JavaScript errors.
 - No full RL training/backtest or live blockchain write was attempted.
 - The owner confirmed Streamlit signup is ready. [Linux/Python 3.12 CI](https://github.com/Moaiz-khan/AI-Agent-for-Crypto-Portfolio-Management/actions/runs/50619423527) passed against commit `cf4c90896bde94c057b26fd2988c7bd1c4bb9840`: dependencies installed successfully, all 11 tests passed, and the running Streamlit health endpoint responded successfully.
-- Public Streamlit deployment and live URL verification are pending. No public app URL is claimed yet.
+- Verified public application: [https://moaiz-crypto.streamlit.app/](https://moaiz-crypto.streamlit.app/). The owner configured this short subdomain and made the app public.
+- An independent signed-out browser check passed at the short URL: simulated-data labels, disabled transactions, rebalance preview, seven-day forecast, market analysis, an honest unconfigured Sepolia message and analyst command. No page JavaScript errors were observed.
+- Streamlit Community Cloud embeds this deployment inside a frame. The browser verification helper now locates the app frame before testing controls, while retaining support for a locally served main-frame app. The earlier outer-page-only check could not see the embedded controls; this was a verification-helper limitation.
+- Machine-readable results and the screenshot are saved in the ignored `.local/live-check-short-url-frames/` directory.
